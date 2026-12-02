@@ -1,151 +1,196 @@
 {
-  "version": 3,
-  "week": "2026-11-12",
-  "startsAt": "2026-11-12T10:00:00Z",
-  "endsAt": "2026-11-19T10:00:00Z",
-  "headline": "GTA Online Event Week: Last One Before GTA 6 (November 12th-18th)",
-  "sourceURL": "https://rockstarintel.com/gta-online-event-week-the-heist-event-november-12th-18th/",
+  "version": 4,
+  "week": "2026-12-03",
+  "startsAt": "2026-12-03T10:00:00Z",
+  "endsAt": "2026-12-10T10:00:00Z",
+  "headline": "GTA Online Event Week: GTA VI Fuels Players (December 3rd-9th)",
+  "sourceURL": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
   "bonuses": [
     {
-      "activity": "Freemode Challenges",
-      "reward": "4X GTA$ and RP"
-    },
-    {
-      "activity": "Stunt Race Series",
+      "activity": "Operation Paper Trail",
       "reward": "3X GTA$ and RP"
     },
     {
-      "activity": "Community Series",
+      "activity": "Money Laundering Missions",
       "reward": "3X GTA$ and RP"
     },
     {
-      "activity": "All Contact Missions",
+      "activity": "All FIB Files",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "Sumo (Remix)",
+      "activity": "Community Combat Series",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "FIB Priority File: The Brute Force File",
-      "reward": "2X GTA$"
+      "activity": "FIB Priority File: The Black Box File",
+      "reward": "2X payout"
+    },
+    {
+      "activity": "Kortz Center Heist (no deaths)",
+      "reward": "Extra GTA$400,000"
     }
   ],
   "sourceName": "RockstarINTEL",
   "discounts": [
     {
-      "item": "Canis Castigator",
+      "item": "Garment Factory",
+      "amount": "40% off"
+    },
+    {
+      "item": "Albany V-STR",
       "amount": "30% off"
     },
     {
-      "item": "Declasse Hotring Sabre",
+      "item": "Benefactor Turreted Limo",
       "amount": "30% off"
     },
     {
-      "item": "Declasse Impaler LX",
+      "item": "BF Surfer Custom",
       "amount": "30% off"
     },
     {
-      "item": "Declasse Tahoma Coupe",
+      "item": "Coil Raiden",
       "amount": "30% off"
     },
     {
-      "item": "Dewbauchee Vagner",
+      "item": "Declasse Yosemite 1500",
       "amount": "30% off"
     },
     {
-      "item": "Karin Vivanite",
+      "item": "Grotti Stinger GT",
       "amount": "30% off"
     },
     {
-      "item": "MTL Wastelander",
+      "item": "Ocelot Penetrator",
       "amount": "30% off"
     },
     {
-      "item": "Obey I-Wagen",
+      "item": "Progen Itali GTB",
       "amount": "30% off"
     },
     {
-      "item": "Obey Tailgater S",
+      "item": "Übermacht Cypher",
       "amount": "30% off"
     },
     {
-      "item": "Übermacht Rebla GTS",
+      "item": "Vulcar Warrener HKR",
       "amount": "30% off"
     }
   ],
   "vehicles": [
     {
       "kind": "podium",
-      "name": "Karin Everon",
-      "detail": "Lucky Wheel spin"
+      "name": "Grotti Itali GTO",
+      "detail": "Lucky Wheel; $1,965,000 at Legendary Motorsport"
     },
     {
       "kind": "prizeRide",
-      "name": "Western Powersurge",
-      "detail": "Top 4 in LS Car Meet Race for 2 days in a row"
+      "name": "Vapid Clique Wagon",
+      "detail": "Top 3 in a LS Car Meet Race 4 days in a row"
     },
     {
       "kind": "testRide",
-      "name": "Weeny Issi Rally",
-      "detail": "Hao Premium Test Ride"
+      "name": "Karin S95",
+      "detail": "Hao Premium Test Ride (PS5, Xbox Series X/S, PC Enhanced)"
     },
     {
       "kind": "testRide",
-      "name": "Übermacht Rebla GTS",
+      "name": "Übermacht Cypher",
       "detail": "Test Track"
     },
     {
       "kind": "testRide",
-      "name": "Declasse Impaler LX",
+      "name": "Coil Raiden",
       "detail": "Test Track"
     },
     {
       "kind": "testRide",
-      "name": "Obey I-Wagen",
+      "name": "Progen Itali GTB",
       "detail": "Test Track"
     },
     {
       "kind": "other",
-      "name": "Declasse Tampa GT",
-      "detail": "Luxury Autos showroom"
+      "name": "Albany Hermes",
+      "detail": "McTony Robbery (Salvage Yard)"
     },
     {
       "kind": "other",
-      "name": "Pfister Astrale",
-      "detail": "Luxury Autos showroom"
-    }
-  ],
-  "rewards": [
-    {
-      "item": "GTA$400,000",
-      "how": "Complete the Kortz Center Heist without dying"
+      "name": "Benefactor Stirling GT",
+      "detail": "Podium Robbery (Salvage Yard)"
     },
     {
-      "item": "GTA$100,000",
-      "how": "Weekly Challenge: win two Stunt Races"
+      "kind": "other",
+      "name": "Lampadati Corsita",
+      "detail": "Gangbanger Robbery (Salvage Yard)"
+    },
+    {
+      "kind": "other",
+      "name": "Pfister X-treme",
+      "detail": "Luxury Autos, Rockford Hills"
+    },
+    {
+      "kind": "other",
+      "name": "Pegassi Horus",
+      "detail": "Luxury Autos, Rockford Hills"
+    },
+    {
+      "kind": "other",
+      "name": "Vulcar Warrener HKR",
+      "detail": "Premium Deluxe Motorsport"
+    },
+    {
+      "kind": "other",
+      "name": "Grotti Stinger GT",
+      "detail": "Premium Deluxe Motorsport"
+    },
+    {
+      "kind": "other",
+      "name": "Declasse Yosemite 1500",
+      "detail": "Premium Deluxe Motorsport"
+    },
+    {
+      "kind": "other",
+      "name": "Albany V-STR",
+      "detail": "Premium Deluxe Motorsport"
+    },
+    {
+      "kind": "other",
+      "name": "Ocelot Penetrator",
+      "detail": "Premium Deluxe Motorsport"
     }
   ],
+  "rewards": [],
   "gunVan": [
     {
-      "item": "Stun Gun",
+      "item": "Compact EMP Launcher",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
     {
-      "item": "Up-n-Atomizer",
+      "item": "Compact Rifle",
       "deal": "10% off",
       "plusDeal": "20% off"
+    },
+    {
+      "item": "MG",
+      "deal": "10% off",
+      "plusDeal": "20% off"
+    },
+    {
+      "item": "Machete",
+      "deal": "10% off",
+      "plusDeal": "20% off"
+    },
+    {
+      "item": "El Strickler",
+      "deal": "10% off",
+      "plusDeal": "30% off"
     },
     {
       "item": "Tactical SMG",
-      "deal": "40% off",
-      "plusDeal": "40% off"
-    },
-    {
-      "item": "Combat Shotgun",
-      "deal": "10% off",
-      "plusDeal": "40% off"
+      "deal": "30% off",
+      "plusDeal": "30% off"
     },
     {
       "item": "Knife",
@@ -166,7 +211,7 @@
       "plusDeal": "20% off"
     },
     {
-      "item": "Molotovs",
+      "item": "Molotov",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
@@ -197,12 +242,11 @@
     }
   ],
   "gtaPlus": [
-    "2 Lucky Wheel spins every 24 hours",
-    "Contact Missions pay 4X GTA$ and RP through December 2"
+    "2 Lucky Wheel spins every 24 hours"
   ],
   "notes": [
-    "Kortz Center Heist has new Primary Targets and its first-completion bonus resets",
-    "Salvage Yard Robberies: Canis Seminole Frontier, Karin Hotring Everon, Grotti Stinger TT",
-    "Premium Race: Down the Drain. Time Trials: Sandy Shores (HSW), Calafia Way"
+    "Weekly Challenge: Complete five FIB Files for GTA$100,000",
+    "Premium Race: Art to Art; HSW Time Trial: Terminal; Time Trial: Raton Canyon",
+    "Kortz Center Heist: new Primary Targets and first-completion bonus reset"
   ]
 }

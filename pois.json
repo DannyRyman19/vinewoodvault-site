@@ -1,5 +1,11 @@
 {
-  "version": 115,
+  "version": 116,
+  "ads": {
+    "rewarded": true,
+    "interstitial": true,
+    "interstitialOnItemExit": true,
+    "interstitialGraceDays": 2
+  },
   "categories": [
     {
       "id": "missions",

@@ -1,29 +1,41 @@
 {
-  "version": 9,
-  "week": "2026-12-03",
-  "startsAt": "2026-12-03T10:00:00Z",
-  "endsAt": "2026-12-10T10:00:00Z",
-  "headline": "GTA Online Event Week: GTA VI Fuels Players (December 3rd-9th)",
-  "sourceURL": "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
+  "version": 10,
+  "week": "2026-12-10",
+  "startsAt": "2026-12-10T10:00:00Z",
+  "endsAt": "2026-12-17T10:00:00Z",
+  "headline": "GTA Online Event Week: Post GTA VI Launch Bonuses (December 10th-16th)",
+  "sourceURL": "https://rockstarintel.com/gta-online-event-week-post-gta-vi-launch-bonuses-december-10th-16th/",
   "bonuses": [
     {
-      "activity": "Operation Paper Trail",
+      "activity": "Junk Energy Skydives",
+      "reward": "4X GTA$ and RP"
+    },
+    {
+      "activity": "Project Overthrow",
       "reward": "3X GTA$ and RP"
     },
     {
-      "activity": "Money Laundering Missions",
-      "reward": "3X GTA$ and RP"
-    },
-    {
-      "activity": "All FIB Files",
+      "activity": "Air Freight Cargo Sell Missions",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "Community Combat Series",
+      "activity": "LSA Operations",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "FIB Priority File: The Black Box File",
+      "activity": "Flight School Lessons",
+      "reward": "2X GTA$ and RP"
+    },
+    {
+      "activity": "Stockpile",
+      "reward": "2X GTA$ and RP"
+    },
+    {
+      "activity": "Community Race Series",
+      "reward": "2X GTA$ and RP"
+    },
+    {
+      "activity": "FIB Priority File: The Brute Force File",
       "reward": "2X payout"
     },
     {
@@ -34,174 +46,108 @@
   "sourceName": "RockstarINTEL",
   "discounts": [
     {
-      "item": "Garment Factory",
+      "item": "Mammoth Avenger including Upgrades and Modifications",
       "amount": "40% off"
     },
     {
-      "item": "Albany V-STR",
+      "item": "Bravado Gauntlet Hellfire",
       "amount": "30% off"
     },
     {
-      "item": "Benefactor Turreted Limo",
+      "item": "Coil Brawler",
       "amount": "30% off"
     },
     {
-      "item": "BF Surfer Custom",
+      "item": "Dinka RT3000",
       "amount": "30% off"
     },
     {
-      "item": "Coil Raiden",
+      "item": "Fathom FR36",
       "amount": "30% off"
     },
     {
-      "item": "Declasse Yosemite 1500",
+      "item": "Lampadati Casco",
       "amount": "30% off"
     },
     {
-      "item": "Grotti Stinger GT",
+      "item": "Lampadati Cinquemila",
       "amount": "30% off"
     },
     {
-      "item": "Ocelot Penetrator",
+      "item": "Vapid GB200",
       "amount": "30% off"
     },
     {
-      "item": "Progen Itali GTB",
-      "amount": "30% off"
-    },
-    {
-      "item": "Übermacht Cypher",
-      "amount": "30% off"
-    },
-    {
-      "item": "Vulcar Warrener HKR",
+      "item": "Zirconium Journey II",
       "amount": "30% off"
     }
   ],
   "vehicles": [
     {
       "kind": "podium",
-      "name": "Grotti Itali GTO",
-      "detail": "Lucky Wheel; $1,965,000 at Legendary Motorsport"
+      "name": "Lampadati Tigon",
+      "detail": "Lucky Wheel; GTA+ members get 2 spins per 24 hours"
     },
     {
       "kind": "prizeRide",
-      "name": "Vapid Clique Wagon",
-      "detail": "Top 3 in a LS Car Meet Race 4 days in a row"
+      "name": "Truffade Z-Type",
+      "detail": "Place top 5 in a LS Car Meet Race"
     },
     {
       "kind": "testRide",
-      "name": "Karin S95",
+      "name": "Benefactor Stirling GT",
       "detail": "Hao Premium Test Ride (PS5, Xbox Series X/S, PC Enhanced)"
     },
     {
       "kind": "testRide",
-      "name": "Übermacht Cypher",
+      "name": "Bravado Gauntlet Hellfire",
       "detail": "Test Track"
     },
     {
       "kind": "testRide",
-      "name": "Coil Raiden",
+      "name": "Lampadati Cinquemila",
       "detail": "Test Track"
     },
     {
       "kind": "testRide",
-      "name": "Progen Itali GTB",
+      "name": "Coil Brawler",
       "detail": "Test Track"
-    },
-    {
-      "kind": "other",
-      "name": "Albany Hermes",
-      "detail": "McTony Robbery (Salvage Yard)"
-    },
-    {
-      "kind": "other",
-      "name": "Benefactor Stirling GT",
-      "detail": "Podium Robbery (Salvage Yard)"
-    },
-    {
-      "kind": "other",
-      "name": "Lampadati Corsita",
-      "detail": "Gangbanger Robbery (Salvage Yard)"
-    },
-    {
-      "kind": "other",
-      "name": "Pfister X-treme",
-      "detail": "Luxury Autos, Rockford Hills"
-    },
-    {
-      "kind": "other",
-      "name": "Pegassi Horus",
-      "detail": "Luxury Autos, Rockford Hills"
-    },
-    {
-      "kind": "other",
-      "name": "Vulcar Warrener HKR",
-      "detail": "Premium Deluxe Motorsport"
-    },
-    {
-      "kind": "other",
-      "name": "Grotti Stinger GT",
-      "detail": "Premium Deluxe Motorsport"
-    },
-    {
-      "kind": "other",
-      "name": "Declasse Yosemite 1500",
-      "detail": "Premium Deluxe Motorsport"
-    },
-    {
-      "kind": "other",
-      "name": "Albany V-STR",
-      "detail": "Premium Deluxe Motorsport"
-    },
-    {
-      "kind": "other",
-      "name": "Ocelot Penetrator",
-      "detail": "Premium Deluxe Motorsport"
     }
   ],
   "rewards": [],
   "gunVan": [
     {
-      "item": "Compact EMP Launcher",
+      "item": "Battle Rifle",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
     {
-      "item": "Compact Rifle",
+      "item": "Combat Shotgun",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
     {
-      "item": "MG",
+      "item": "Railgun",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
     {
-      "item": "Machete",
+      "item": "RPG",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
     {
-      "item": "El Strickler",
+      "item": "Nightstick",
       "deal": "10% off",
-      "plusDeal": "30% off"
+      "plusDeal": "20% off"
     },
     {
-      "item": "Tactical SMG",
-      "deal": "30% off",
-      "plusDeal": "30% off"
+      "item": "Micro SMG",
+      "deal": "10% off",
+      "plusDeal": "20% off"
     },
     {
-      "item": "Knife",
-      "deal": "Free"
-    },
-    {
-      "item": "Baseball Bat",
-      "deal": "Free"
-    },
-    {
-      "item": "Sticky Bombs",
+      "item": "Tear Gas",
       "deal": "10% off",
       "plusDeal": "20% off"
     },
@@ -218,35 +164,40 @@
     {
       "item": "Super Light Armor",
       "deal": "10% off",
-      "plusDeal": "80% off"
+      "plusDeal": "20% off"
     },
     {
       "item": "Light Armor",
       "deal": "10% off",
-      "plusDeal": "80% off"
+      "plusDeal": "20% off"
     },
     {
       "item": "Standard Armor",
       "deal": "10% off",
-      "plusDeal": "80% off"
+      "plusDeal": "20% off"
     },
     {
       "item": "Heavy Armor",
       "deal": "10% off",
-      "plusDeal": "80% off"
+      "plusDeal": "20% off"
     },
     {
       "item": "Super Heavy Armor",
       "deal": "10% off",
-      "plusDeal": "80% off"
+      "plusDeal": "20% off"
+    },
+    {
+      "item": "Battle Rifle (special offer)",
+      "deal": "30% off",
+      "plusDeal": "30% off"
     }
   ],
   "gtaPlus": [
     "2 Lucky Wheel spins every 24 hours"
   ],
   "notes": [
-    "Weekly Challenge: Complete five FIB Files for GTA$100,000",
-    "Premium Race: Art to Art; HSW Time Trial: Terminal; Time Trial: Raton Canyon",
-    "Kortz Center Heist: new Primary Targets and first-completion bonus reset"
+    "Kortz Center Heist: new Primary Targets and first-completion bonus resets",
+    "FIB Priority File this week: The Brute Force File",
+    "Weekly Challenge: complete one Project Overthrow mission for GTA$100,000"
   ]
 }

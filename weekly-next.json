@@ -1,165 +1,232 @@
 {
-  "version": 5,
-  "week": "2026-12-10",
-  "startsAt": "2026-12-10T10:00:00Z",
-  "endsAt": "2026-12-17T10:00:00Z",
-  "headline": "GTA Online Event Week: Post GTA VI Launch Bonuses (December 10th-16th)",
-  "sourceURL": "https://rockstarintel.com/gta-online-event-week-post-gta-vi-launch-bonuses-december-10th-16th/",
+  "version": 6,
+  "week": "2026-12-17",
+  "startsAt": "2026-12-17T10:00:00Z",
+  "endsAt": "2026-12-24T10:00:00Z",
+  "headline": "GTA Online Event Week: Christmas Weekly Update (December 17th-22nd)",
+  "sourceURL": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
   "bonuses": [
     {
-      "activity": "Junk Energy Skydives",
-      "reward": "4X GTA$ and RP"
+      "activity": "Pizza Deliveries",
+      "reward": "5X GTA$ and RP"
     },
     {
-      "activity": "Project Overthrow",
+      "activity": "Snowball Deathmatches",
       "reward": "3X GTA$ and RP"
     },
     {
-      "activity": "Air Freight Cargo Sell Missions",
+      "activity": "Holiday Adversary Modes: Entourage (Festive Remix) and Beast vs. Slasher",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "LSA Operations",
+      "activity": "Community Series",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "Flight School Lessons",
+      "activity": "Cocaine Sell Missions",
       "reward": "2X GTA$ and RP"
     },
     {
-      "activity": "Stockpile",
-      "reward": "2X GTA$ and RP"
-    },
-    {
-      "activity": "Community Race Series",
-      "reward": "2X GTA$ and RP"
-    },
-    {
-      "activity": "FIB Priority File: The Brute Force File",
-      "reward": "2X payout"
-    },
-    {
-      "activity": "Kortz Center Heist (no deaths)",
-      "reward": "Extra GTA$400,000"
+      "activity": "Street Dealers",
+      "reward": "2X GTA$"
     }
   ],
   "sourceName": "RockstarINTEL",
   "discounts": [
     {
-      "item": "Mammoth Avenger including Upgrades and Modifications",
+      "item": "HSW Upgrades",
       "amount": "40% off"
     },
     {
-      "item": "Bravado Gauntlet Hellfire",
+      "item": "BF Dune FAV",
       "amount": "30% off"
     },
     {
-      "item": "Coil Brawler",
+      "item": "Classique Broadway",
       "amount": "30% off"
     },
     {
-      "item": "Dinka RT3000",
+      "item": "Declasse Drift Yosemite",
       "amount": "30% off"
     },
     {
-      "item": "Fathom FR36",
+      "item": "Declasse Tulip M-100",
       "amount": "30% off"
     },
     {
-      "item": "Lampadati Casco",
+      "item": "Grotti Turismo Classic",
       "amount": "30% off"
     },
     {
-      "item": "Lampadati Cinquemila",
+      "item": "HVY Nightshark",
       "amount": "30% off"
     },
     {
-      "item": "Vapid GB200",
+      "item": "Invetero Coquette D1",
       "amount": "30% off"
     },
     {
-      "item": "Zirconium Journey II",
+      "item": "Maxwell Vagrant",
+      "amount": "30% off"
+    },
+    {
+      "item": "Ocelot Ardent",
+      "amount": "30% off"
+    },
+    {
+      "item": "Pegassi Tempesta",
+      "amount": "30% off"
+    },
+    {
+      "item": "Pfister Neon",
+      "amount": "30% off"
+    },
+    {
+      "item": "Schyster Deviant",
+      "amount": "30% off"
+    },
+    {
+      "item": "Übermacht Revolter",
+      "amount": "30% off"
+    },
+    {
+      "item": "Vapid Trophy Truck",
+      "amount": "30% off"
+    },
+    {
+      "item": "Vapid Winky",
       "amount": "30% off"
     }
   ],
   "vehicles": [
     {
       "kind": "podium",
-      "name": "Lampadati Tigon",
-      "detail": "Lucky Wheel; GTA+ members get 2 spins per 24 hours"
+      "name": "Nagasaki Shinobi",
+      "detail": "Lucky Wheel; $2,480,500 at Legendary Motorsport"
     },
     {
       "kind": "prizeRide",
-      "name": "Truffade Z-Type",
-      "detail": "Place top 5 in a LS Car Meet Race"
+      "name": "Übermacht SC1",
+      "detail": "Top 4 in LS Car Meet Race 3 days in a row"
     },
     {
       "kind": "testRide",
-      "name": "Benefactor Stirling GT",
+      "name": "Penaud La Coureuse",
       "detail": "Hao Premium Test Ride (PS5, Xbox Series X/S, PC Enhanced)"
     },
     {
-      "kind": "testRide",
-      "name": "Bravado Gauntlet Hellfire",
-      "detail": "Test Track"
+      "kind": "free",
+      "name": "Maibatsu MonstroCiti",
+      "detail": "Claim at Southern San Andreas Super Autos through Jan 6"
     },
     {
-      "kind": "testRide",
-      "name": "Lampadati Cinquemila",
-      "detail": "Test Track"
+      "kind": "other",
+      "name": "Pegassi Tempesta",
+      "detail": "Test Track vehicle"
     },
     {
-      "kind": "testRide",
-      "name": "Coil Brawler",
-      "detail": "Test Track"
+      "kind": "other",
+      "name": "Pfister Neon",
+      "detail": "Test Track vehicle"
+    },
+    {
+      "kind": "other",
+      "name": "Schyster Deviant",
+      "detail": "Test Track vehicle"
     }
   ],
-  "rewards": [],
-  "gunVan": [
+  "rewards": [
     {
-      "item": "Battle Rifle",
-      "deal": "10% off",
-      "plusDeal": "20% off"
+      "item": "20X Firework Rockets",
+      "how": "Log in this week"
     },
     {
-      "item": "Combat Shotgun",
+      "item": "Full Snacks, Armor and Ammo",
+      "how": "Log in this week"
+    },
+    {
+      "item": "Brown Festive Reindeer Hat",
+      "how": "Log in this week"
+    },
+    {
+      "item": "Silver Reindeer Pendant",
+      "how": "Log in this week"
+    },
+    {
+      "item": "Champagne Pop Fitted Jacket and Pants",
+      "how": "Log in this week"
+    },
+    {
+      "item": "White Festive Reindeer Hat",
+      "how": "Log in (Rockstar Mailing List subscribers)"
+    },
+    {
+      "item": "GTA$200,000",
+      "how": "Win five Adversary Modes (Weekly Challenge)"
+    }
+  ],
+  "gunVan": [
+    {
+      "item": "Candy Cane",
+      "deal": "Free"
+    },
+    {
+      "item": "Snowball Launcher",
+      "deal": "Free"
+    },
+    {
+      "item": "Firework Launcher",
+      "deal": "Free"
+    },
+    {
+      "item": "Widowmaker",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
+    },
+    {
+      "item": "El Strickler",
+      "deal": "10% off",
+      "plusDeal": "Free"
+    },
+    {
+      "item": "Stun Gun",
+      "deal": "10% off",
+      "plusDeal": "Free"
     },
     {
       "item": "Railgun",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
     },
     {
-      "item": "RPG",
+      "item": "Unholy Hellbringer",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
     },
     {
-      "item": "Nightstick",
+      "item": "Up-n-Atomizer",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
     },
     {
-      "item": "Micro SMG",
+      "item": "Molotovs",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
     },
     {
       "item": "Tear Gas",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
     },
     {
-      "item": "Proximity Mines",
+      "item": "Sticky Bombs",
       "deal": "10% off",
-      "plusDeal": "20% off"
+      "plusDeal": "Free"
     },
     {
-      "item": "Molotov",
-      "deal": "10% off",
-      "plusDeal": "20% off"
+      "item": "Widowmaker",
+      "deal": "50% off",
+      "plusDeal": "50% off"
     },
     {
       "item": "Super Light Armor",
@@ -185,19 +252,15 @@
       "item": "Super Heavy Armor",
       "deal": "10% off",
       "plusDeal": "20% off"
-    },
-    {
-      "item": "Battle Rifle (special offer)",
-      "deal": "30% off",
-      "plusDeal": "30% off"
     }
   ],
   "gtaPlus": [
-    "2 Lucky Wheel spins every 24 hours"
+    "2 Lucky Wheel spins every 24 hours",
+    "NBA 2K27 GTA VI items free if claimed by March 31st 2027"
   ],
   "notes": [
-    "Kortz Center Heist: new Primary Targets and first-completion bonus resets",
-    "FIB Priority File this week: The Brute Force File",
-    "Weekly Challenge: complete one Project Overthrow mission for GTA$100,000"
+    "Kortz Center Heist: new Primary Targets, extra GTA$400,000 for no deaths",
+    "FIB Priority File: The Fine Art File pays double",
+    "Festive modes return: The Gooch, Weazel Plaza Shootout, Yeti Hunt"
   ]
 }

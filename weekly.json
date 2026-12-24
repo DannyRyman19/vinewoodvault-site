@@ -1,10 +1,10 @@
 {
-  "version": 11,
-  "week": "2026-12-17",
-  "startsAt": "2026-12-17T10:00:00Z",
-  "endsAt": "2026-12-24T10:00:00Z",
-  "headline": "GTA Online Event Week: Christmas Weekly Update (December 17th-22nd)",
-  "sourceURL": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
+  "version": 12,
+  "week": "2026-12-24",
+  "startsAt": "2026-12-24T10:00:00Z",
+  "endsAt": "2026-12-31T10:00:00Z",
+  "headline": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
+  "sourceURL": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
   "bonuses": [
     {
       "activity": "Pizza Deliveries",
@@ -102,12 +102,12 @@
     {
       "kind": "podium",
       "name": "Nagasaki Shinobi",
-      "detail": "Lucky Wheel; $2,480,500 at Legendary Motorsport"
+      "detail": "Lucky Wheel; 2 spins per 24 hours for GTA+ members"
     },
     {
       "kind": "prizeRide",
       "name": "Übermacht SC1",
-      "detail": "Top 4 in LS Car Meet Race 3 days in a row"
+      "detail": "Top 4 in a LS Car Meet Race 3 days in a row"
     },
     {
       "kind": "testRide",
@@ -117,22 +117,37 @@
     {
       "kind": "free",
       "name": "Maibatsu MonstroCiti",
-      "detail": "Claim at Southern San Andreas Super Autos through Jan 6"
+      "detail": "Claim at Southern San Andreas Super Autos through January 6th"
     },
     {
       "kind": "other",
+      "name": "Pegassi Torero",
+      "detail": "Podium Robbery reward, claimable"
+    },
+    {
+      "kind": "other",
+      "name": "Karin Hotring Everon",
+      "detail": "Duggan Ship Robbery"
+    },
+    {
+      "kind": "other",
+      "name": "Grotti Cheetah Classic",
+      "detail": "Gangbanger Robbery"
+    },
+    {
+      "kind": "testRide",
       "name": "Pegassi Tempesta",
-      "detail": "Test Track vehicle"
+      "detail": "Test Track"
     },
     {
-      "kind": "other",
+      "kind": "testRide",
       "name": "Pfister Neon",
-      "detail": "Test Track vehicle"
+      "detail": "Test Track"
     },
     {
-      "kind": "other",
+      "kind": "testRide",
       "name": "Schyster Deviant",
-      "detail": "Test Track vehicle"
+      "detail": "Test Track"
     }
   ],
   "rewards": [
@@ -153,16 +168,20 @@
       "how": "Log in this week"
     },
     {
-      "item": "Champagne Pop Fitted Jacket and Pants",
+      "item": "Champagne Pop Fitted Jacket",
+      "how": "Log in this week"
+    },
+    {
+      "item": "Champagne Pop Pants",
       "how": "Log in this week"
     },
     {
       "item": "White Festive Reindeer Hat",
-      "how": "Log in (Rockstar Mailing List subscribers)"
+      "how": "Rockstar Mailing List subscribers: log in (delivered within 72 hours)"
     },
     {
-      "item": "GTA$200,000",
-      "how": "Win five Adversary Modes (Weekly Challenge)"
+      "item": "Weekly Challenge: GTA$200,000",
+      "how": "Win five Snowball Deathmatches"
     }
   ],
   "gunVan": [
@@ -224,11 +243,6 @@
       "plusDeal": "Free"
     },
     {
-      "item": "Widowmaker",
-      "deal": "50% off",
-      "plusDeal": "50% off"
-    },
-    {
       "item": "Super Light Armor",
       "deal": "10% off",
       "plusDeal": "20% off"
@@ -256,11 +270,11 @@
   ],
   "gtaPlus": [
     "2 Lucky Wheel spins every 24 hours",
-    "NBA 2K27 GTA VI items free if claimed by March 31st 2027"
+    "Free GTA VI x GTA+ items in NBA 2K27 if claimed by March 31st 2027"
   ],
   "notes": [
-    "Kortz Center Heist: new Primary Targets, extra GTA$400,000 for no deaths",
-    "FIB Priority File: The Fine Art File pays double",
+    "Kortz Center Heist: new Primary Targets, first-completion bonus resets, no-death bonus GTA$400,000",
+    "FIB Priority File: The Project Breakaway File, pays double",
     "Festive modes return: The Gooch, Weazel Plaza Shootout, Yeti Hunt"
   ]
 }

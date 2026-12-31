@@ -1,10 +1,10 @@
 {
-  "version": 12,
-  "week": "2026-12-24",
-  "startsAt": "2026-12-24T10:00:00Z",
-  "endsAt": "2026-12-31T10:00:00Z",
-  "headline": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
-  "sourceURL": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+  "version": 13,
+  "week": "2026-12-31",
+  "startsAt": "2026-12-31T10:00:00Z",
+  "endsAt": "2027-01-07T10:00:00Z",
+  "headline": "GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th)",
+  "sourceURL": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/",
   "bonuses": [
     {
       "activity": "Pizza Deliveries",
@@ -121,18 +121,18 @@
     },
     {
       "kind": "other",
-      "name": "Pegassi Torero",
-      "detail": "Podium Robbery reward, claimable"
+      "name": "Pfister Comet Safari",
+      "detail": "Gangbanger Robbery, claimable"
     },
     {
       "kind": "other",
-      "name": "Karin Hotring Everon",
-      "detail": "Duggan Ship Robbery"
+      "name": "Annis ZR350",
+      "detail": "Cargo Ship Robbery"
     },
     {
       "kind": "other",
-      "name": "Grotti Cheetah Classic",
-      "detail": "Gangbanger Robbery"
+      "name": "Pegassi Zorrusso",
+      "detail": "McTony Robbery"
     },
     {
       "kind": "testRide",
@@ -181,7 +181,7 @@
     },
     {
       "item": "Weekly Challenge: GTA$200,000",
-      "how": "Win five Snowball Deathmatches"
+      "how": "Complete 10 Pizza Deliveries"
     }
   ],
   "gunVan": [
@@ -226,6 +226,11 @@
       "item": "Up-n-Atomizer",
       "deal": "10% off",
       "plusDeal": "Free"
+    },
+    {
+      "item": "Widowmaker",
+      "deal": "50% off",
+      "plusDeal": "50% off"
     },
     {
       "item": "Molotovs",
@@ -275,6 +280,6 @@
   "notes": [
     "Kortz Center Heist: new Primary Targets, first-completion bonus resets, no-death bonus GTA$400,000",
     "FIB Priority File: The Project Breakaway File, pays double",
-    "Festive modes return: The Gooch, Weazel Plaza Shootout, Yeti Hunt"
+    "Snow has been removed one week early"
   ]
 }
